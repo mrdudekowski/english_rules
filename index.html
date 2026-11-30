@@ -648,12 +648,14 @@
       bottom: clamp(10px, 1.2vw, 18px);
       width: min(45%, 250px);
       height: auto;
+      max-height: none;
       aspect-ratio: 1;
       border: 0;
       background-color: transparent;
       background-repeat: no-repeat;
       background-position: right bottom;
       background-size: contain;
+      object-fit: contain;
     }
     .card:has(> .card-visual.summary-countable)::after,
     .card:has(> .card-visual.summary-amount)::after {
@@ -1063,8 +1065,8 @@
         <div class="topline teal"></div><div class="kicker">6 · ВОПРОС О КОЛИЧЕСТВЕ</div>
         <h2>HOW MANY или HOW MUCH?</h2>
         <div class="grid two">
-          <div class="card"><div class="card-visual summary-art summary-countable" role="img" aria-label="Пять отдельных героев, которых можно пересчитать"></div><div class="chips"><span class="chip teal">HOW MANY · МОЖНО ПОСЧИТАТЬ</span></div><div class="example"><p class="question">How many heroes came to help?</p><p class="answer">Сколько героев пришло на помощь?</p></div><p class="explain">Героев можно пересчитать: один, два, три…</p><div class="example"><p class="question">How many players are on the field?</p><p class="answer">Сколько игроков на поле?</p></div></div>
-          <div class="card"><div class="card-visual summary-art summary-amount" role="img" aria-label="Вода в кувшине и билет с монетами"></div><div class="chips"><span class="chip orange">HOW MUCH · КОЛИЧЕСТВО / МАССА</span></div><div class="example"><p class="question">How much water is left?</p><p class="answer">Сколько осталось воды?</p></div><p class="explain">Воду считаем как количество, а не отдельные предметы.</p><div class="example"><p class="question">How much is the ticket?</p><p class="answer">Сколько стоит билет?</p></div></div>
+          <div class="card"><img class="card-visual summary-art summary-countable" src="assets/how-many-summary.png" alt="Пять отдельных героев, которых можно пересчитать"><div class="chips"><span class="chip teal">HOW MANY · МОЖНО ПОСЧИТАТЬ</span></div><div class="example"><p class="question">How many heroes came to help?</p><p class="answer">Сколько героев пришло на помощь?</p></div><p class="explain">Героев можно пересчитать: один, два, три…</p><div class="example"><p class="question">How many players are on the field?</p><p class="answer">Сколько игроков на поле?</p></div></div>
+          <div class="card"><img class="card-visual summary-art summary-amount" src="assets/how-much-summary.png" alt="Вода в кувшине и билет с монетами"><div class="chips"><span class="chip orange">HOW MUCH · КОЛИЧЕСТВО / МАССА</span></div><div class="example"><p class="question">How much water is left?</p><p class="answer">Сколько осталось воды?</p></div><p class="explain">Воду считаем как количество, а не отдельные предметы.</p><div class="example"><p class="question">How much is the ticket?</p><p class="answer">Сколько стоит билет?</p></div></div>
         </div>
         <div class="banner teal"><p>В русском в обоих случаях часто будет «сколько?». В английском выбираем MANY для счётных вещей, MUCH — для несчётных.</p></div>
         <div class="footer-line"><span class="brand">AMOUNT</span><span>13 / 22</span></div>
